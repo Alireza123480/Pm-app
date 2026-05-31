@@ -1,0 +1,6 @@
+{
+  "name": "Secure Intranet",
+  "description": "Secure intranet portal simulating end-to-end encrypted private messaging and secure file storage with integrity checking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
